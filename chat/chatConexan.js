@@ -184,10 +184,10 @@
   // SISTEMA DE NOTIFICACIONES
   // ============================
   const notificacionesBase = [
-{
-id: 001,
-titulo: "Aviso",
-descripcion: "**COMUNICADO OFICIAL | HIMNARIO ADVENTISTA PRO**
+    {
+      id: 103,
+      titulo: "Aviso",
+      descripcion: `**COMUNICADO OFICIAL | HIMNARIO ADVENTISTA PRO**
 
 Estimados usuarios:
 
@@ -202,11 +202,11 @@ Nuestro compromiso es respetar los períodos de servicio adquiridos y buscar una
 Agradecemos profundamente su paciencia, comprensión y confianza en nuestro proyecto.
 
 **PROYECTO JA**
-Himnario Adventista PRO",
-fecha: "2026-12-11",
-categoria: "promo-app",
-leida: false,
-},
+Himnario Adventista PRO`,
+      fecha: "2026-12-11",
+      categoria: "anuncio",
+      leida: false,
+    },
     {
       id: 101,
       imagen: "//proyectoja.github.io/images/arcan-player-bannerUno.png",
@@ -6373,4 +6373,3 @@ leida: false,
 
 
 })();
-
