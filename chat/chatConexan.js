@@ -204,6 +204,7 @@ Agradecemos profundamente su paciencia, comprensión y confianza en nuestro proy
 **PROYECTO JA**
 Himnario Adventista PRO",
 fecha: "2026-12-11",
+categoria: "promo-app",
 leida: false,
 },
     {
