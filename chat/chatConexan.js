@@ -184,6 +184,28 @@
   // SISTEMA DE NOTIFICACIONES
   // ============================
   const notificacionesBase = [
+{
+id: 001,
+titulo: "Aviso",
+descripcion: "**COMUNICADO OFICIAL | HIMNARIO ADVENTISTA PRO**
+
+Estimados usuarios:
+
+Actualmente estamos experimentando una incidencia técnica relacionada con nuestro proveedor externo de procesamiento de pagos, la cual está afectando temporalmente la validación de algunas suscripciones.
+
+Queremos aclarar que Himnario Adventista PRO continúa en funcionamiento y que estamos trabajando para restablecer el acceso a las funcionalidades contratadas por nuestros usuarios.
+
+Si has adquirido una suscripción y estás presentando dificultades para acceder a ella, por favor, comunícate con nuestro equipo de soporte y conserva tu comprobante de pago.
+
+Nuestro compromiso es respetar los períodos de servicio adquiridos y buscar una solución que proteja a nuestros usuarios.
+
+Agradecemos profundamente su paciencia, comprensión y confianza en nuestro proyecto.
+
+**PROYECTO JA**
+Himnario Adventista PRO",
+fecha: "2026-12-11",
+leida: false,
+},
     {
       id: 101,
       imagen: "//proyectoja.github.io/images/arcan-player-bannerUno.png",
